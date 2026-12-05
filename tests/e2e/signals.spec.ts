@@ -67,7 +67,7 @@ test.describe('sections', () => {
     await expect(page.locator('.cover')).toBeVisible();
     await expect(page.locator('.cover-name')).toHaveText('marv1nnnnn');
     await expect(page.getByText(/YouWare/).first()).toBeVisible();
-    await expect(page.getByRole('link', { name: '@marv1nnnnn' })).toBeVisible();
+    await expect(page.getByRole('link', { name: '@marv1nnnnn', exact: true })).toBeVisible();
   });
 
   test('navigating between sections keeps the same canvas', async ({ page }) => {
