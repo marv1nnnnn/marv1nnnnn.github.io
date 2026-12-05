@@ -8,7 +8,7 @@
 - **`types/scanner.ts`** — Signal and page content types; update when extending content shape.
 - **`scripts/clin-content.js`** — Exports positively allowlisted `site` notes from the private Clin vault.
 - **`content/`** and **`data/shows.json`** — Generated website data; edit their Clin sources, not these files directly.
-- **`public/`** — Audio, images, resume PDFs, OG image, favicons.
+- **`public/`** — Audio, images, OG image, favicons.
 
 ## Commands
 

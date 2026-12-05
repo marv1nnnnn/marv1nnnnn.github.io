@@ -20,17 +20,7 @@
     "subtitle": "Beijing, 2016–2021",
     "href": "/shows"
   },
-  "resume": {
-    "label": "Resume",
-    "subtitle": "Machine Learning Engineer",
-    "href": "/resume/marvin-ma-machine-learning-engineer.pdf"
-  },
   "contact": [
-    {
-      "label": "Email",
-      "value": "marvin1996325@gmail.com",
-      "href": "mailto:marvin1996325@gmail.com"
-    },
     {
       "label": "GitHub",
       "value": "@marv1nnnnn",

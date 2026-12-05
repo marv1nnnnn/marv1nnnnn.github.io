@@ -34,7 +34,7 @@ pnpm lint      # ESLint
 | `app/signals/**`, `app/shows` | Redirects from the old URLs |
 | `content/<signal>/` | `signal.json` + page JSON / `cards/*.md` |
 | `lib/signals.json` | Generated — do not edit by hand |
-| `public/` | Static assets (`audio/`, `images/`, `resume/`, etc.) |
+| `public/` | Static assets (`audio/`, `images/`, etc.) |
 
 ## Content
 
